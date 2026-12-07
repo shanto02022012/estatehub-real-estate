@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="EstateHub - Find your dream home, apartment or property.">
+  <title>EstateHub | Find Your Place</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <nav class="navbar container">
+      <a href="#" class="logo"><span class="logo-mark">E</span> estate<span>hub.</span></a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#properties">Properties</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a href="#properties" class="nav-button">Explore Properties <span>↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <span class="eyebrow light-eyebrow">YOUR NEXT CHAPTER STARTS HERE</span>
+        <h1>Find a place<br>you'll <em>love</em> to live.</h1>
+        <p>Discover thoughtfully selected homes and properties that match your lifestyle.</p>
+        <a href="#properties" class="primary-button">Explore Properties <span>↗</span></a>
+      </div>
+      <div class="hero-note">A better way to find your place.</div>
+    </section>
+
+    <section class="search-section container">
+      <div class="search-heading">
+        <div>
+          <span class="eyebrow">PROPERTY SEARCH</span>
+          <h2>What are you looking for?</h2>
+        </div>
+        <p>Start with a location, property type or budget.</p>
+      </div>
+
+      <div class="search-panel">
+        <div class="search-field location-field">
+          <label for="locationSearch">Location or keyword</label>
+          <input type="text" id="locationSearch" placeholder="e.g. Dhaka, Gulshan...">
+        </div>
+        <div class="search-field">
+          <label for="typeFilter">Property type</label>
+          <select id="typeFilter">
+            <option value="all">All types</option>
+            <option value="Apartment">Apartment</option>
+            <option value="House">House</option>
+            <option value="Villa">Villa</option>
+          </select>
+        </div>
+        <div class="search-field">
+          <label for="purposeFilter">Purpose</label>
+          <select id="purposeFilter">
+            <option value="all">Buy & Rent</option>
+            <option value="Buy">For Sale</option>
+            <option value="Rent">For Rent</option>
+          </select>
+        </div>
+        <button class="search-button" id="searchButton">Search <span>→</span></button>
+      </div>
+    </section>
+
+    <section class="properties-section section-padding" id="properties">
+      <div class="container">
+        <div class="section-top">
+          <div>
+            <span class="eyebrow">HANDPICKED FOR YOU</span>
+            <h2>Explore our properties<span class="accent-dot">.</span></h2>
+            <p class="section-description">Find a space that feels like it was made for you.</p>
+          </div>
+          <a href="#properties" class="text-link">View all properties ↗</a>
+        </div>
+
+        <div class="filter-tabs" id="filterTabs">
+          <button class="filter-tab active" data-filter="all">All Properties</button>
+          <button class="filter-tab" data-filter="Buy">For Sale</button>
+          <button class="filter-tab" data-filter="Rent">For Rent</button>
+        </div>
+
+        <div class="property-grid" id="propertyGrid"></div>
+        <p class="no-results" id="noResults" hidden>No properties found. Try changing your search.</p>
+      </div>
+    </section>
+
+    <section class="about-section section-padding" id="about">
+      <div class="container about-grid">
+        <div class="about-image-wrap">
+          <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=85" alt="Modern home interior">
+          <div class="image-caption"><strong>Spaces that inspire.</strong><span>Find your place with EstateHub.</span></div>
+        </div>
+        <div class="about-content">
+          <span class="eyebrow">ABOUT ESTATEHUB</span>
+          <h2>More than a property.<br><em>A place to belong.</em></h2>
+          <p>Finding the right property is about more than walls and windows. It's about discovering a space that fits your everyday life and future plans.</p>
+          <p>EstateHub is a real estate website concept designed to make exploring properties simple, clear and enjoyable.</p>
+          <a href="#properties" class="dark-button">Discover Properties <span>↗</span></a>
+          <div class="about-points">
+            <div><strong>01</strong><span>Explore with ease</span></div>
+            <div><strong>02</strong><span>Compare your options</span></div>
+            <div><strong>03</strong><span>Find your next place</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="features-section section-padding">
+      <div class="container">
+        <div class="center-heading">
+          <span class="eyebrow">THE ESTATEHUB EXPERIENCE</span>
+          <h2>A simpler way to find home.</h2>
+        </div>
+        <div class="features-grid">
+          <article class="feature-card">
+            <span class="feature-number">01</span>
+            <div class="feature-icon">⌕</div>
+            <h3>Easy Discovery</h3>
+            <p>Browse property options with simple search and category filters.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-number">02</span>
+            <div class="feature-icon">◇</div>
+            <h3>Curated Spaces</h3>
+            <p>Explore a selection of homes, apartments and unique spaces.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-number">03</span>
+            <div class="feature-icon">↗</div>
+            <h3>Clear Details</h3>
+            <p>Review key property information before making your decision.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section section-padding" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-copy">
+          <span class="eyebrow light-eyebrow">LET'S CONNECT</span>
+          <h2>Have a property<br>in mind?</h2>
+          <p>Send a demo inquiry using the form. This sample website does not send or store messages.</p>
+          <div class="contact-detail"><span>✉</span> hello@estatehub.example</div>
+          <div class="contact-detail"><span>⌖</span> Dhaka, Bangladesh</div>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <h3>Send an inquiry</h3>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Your name</label>
+              <input id="name" type="text" placeholder="Full name" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Email address</label>
+              <input id="email" type="email" placeholder="Email address" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="interest">I'm interested in</label>
+            <select id="interest">
+              <option>Buying a property</option>
+              <option>Renting a property</option>
+              <option>General inquiry</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Your message</label>
+            <textarea id="message" rows="4" placeholder="Tell us what you're looking for..." required></textarea>
+          </div>
+          <button type="submit" class="form-button">Send inquiry <span>↗</span></button>
+          <p class="form-notice" id="formNotice" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-main">
+      <div>
+        <a href="#" class="logo footer-logo"><span class="logo-mark">E</span> estate<span>hub.</span></a>
+        <p>A real estate website concept.<br>Find a place to call your own.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#properties">Properties</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="year"></span> EstateHub. Demo website.</span>
+      <span>Designed for better living.</span>
+    </div>
+  </footer>
+
+  <div class="modal" id="propertyModal" aria-hidden="true">
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="Close">×</button>
+      <img id="modalImage" src="" alt="Property">
+      <div class="modal-body">
+        <span class="property-tag" id="modalTag"></span>
+        <h2 id="modalTitle"></h2>
+        <p class="modal-location" id="modalLocation"></p>
+        <h3 id="modalPrice"></h3>
+        <div class="modal-specs" id="modalSpecs"></div>
+        <p id="modalDescription"></p>
+        <a href="#contact" class="dark-button" id="modalContact">Ask about this property ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
